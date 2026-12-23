@@ -1,0 +1,17 @@
+
+# class Student:
+#     def __init__(self,name,age):
+#         self.name = name
+#         self.age = age
+
+#     def show_info(self):
+#         print(f"Аты: {self.name},Жашы:{self.age}")
+
+# panda = Student("Nurtilek:",19)
+# uli = Student("ularbek:",18)
+
+# panda.show_info()
+# uli.show_info()
+
+
+
